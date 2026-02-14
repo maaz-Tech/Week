@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff4e80, #ff758c, #ff7eb3);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    color: white;
+}
+
+.center-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 500px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.love-text {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 10px;
+    background: white;
+    color: #ff4e80;
+    border-radius: 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: #ff4e80;
+    color: white;
+}
+
+.special {
+    background: #ff1744;
+    color: white;
+}
+
+.special:hover {
+    background: white;
+    color: #ff1744;
+}
+
+/* Floating Hearts */
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: red;
+    transform: rotate(45deg);
+    animation: float 6s infinite;
+}
+
+@keyframes float {
+    0% { bottom: -10%; opacity: 1; }
+    100% { bottom: 100%; opacity: 0; }
+}
